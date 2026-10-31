@@ -1,0 +1,7 @@
+# Base de datos BLAST (pesada): se descarga y arma con scripts/descargar.py
+db/
+
+# Entorno virtual: se recrea con pip install -r requirements.txt
+.venv/
+__pycache__/
+*.pyc
