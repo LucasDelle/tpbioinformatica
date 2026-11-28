@@ -1,0 +1,23 @@
+BLASTP local contra Swiss-Prot
+Consulta: NM_000345.4_frame+2 (1058 aa)
+Hits encontrados: 2
+
+  #  Accession  %Ident   E-value    Bits  Cob%  Proteína [especie]
+  1  Q6NZ67       44.1  2.58e+00    34.3   3.2  Mitotic-spindle organizing protein 2B [Homo sapiens]
+  2  A5PJV8       42.4  5.24e+00    33.1   3.1  Mitotic-spindle organizing protein 2 [Bos taurus]
+
+----------------------------------------------------------------------
+Q6NZ67 Mitotic-spindle organizing protein 2B [Homo sapiens]
+Score = 34.3 bits, E-value = 2.58e+00, Identidades = 15/34, Positivos = 18/34, Gaps = 0
+
+Query  5     RGPREGASDRAPRRGSEVRAGCSADPGPAPPRAS
+             R  REG+S R PR+ S  R      PG +P R S
+Sbjct  124   RSSREGSSQRMPRQPSATRLPKGGGPGKSPTRGS
+
+----------------------------------------------------------------------
+A5PJV8 Mitotic-spindle organizing protein 2 [Bos taurus]
+Score = 33.1 bits, E-value = 5.24e+00, Identidades = 14/33, Positivos = 18/33, Gaps = 0
+
+Query  5     RGPREGASDRAPRRGSEVRAGCSADPGPAPPRA
+             RG R+G   R PR+ S  R      PG +PPR+
+Sbjct  124   RGGRDGPGQRMPRQPSASRLPKGGGPGRSPPRS

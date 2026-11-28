@@ -1,0 +1,12 @@
+﻿
+[remoto] BLAST de NM_000345.4_ORF_frame+1 (140 aa)...
+python.exe : 
+C:\Users\lukit\Desktop\Facultad\5to\Bioinformatica\tpbioinformatica\.venv\Lib\site-packages\Bio\Blast\NCBIWWW.py:275: 
+BiopythonWarning: BLAST request GPNXG4JD016 is taking longer than 10 minutes, consider re-issuing it
+En línea: 1 Carácter: 302
++ ... tch {} } }; & .venv\Scripts\python.exe -u scripts\ex2.py output\ex1_o ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\lukit\...r re-issuing it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(

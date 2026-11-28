@@ -1,0 +1,29 @@
+Alineamiento de 5 secuencias, 154 columnas
+
+Identidad de cada especie con la proteína humana:
+  Homo_sapiens_NM_000345.4        100.0%
+  Mus_musculus_O55042              95.0%
+  Rattus_norvegicus_P37377         95.0%
+  Serinus_canaria_Q91448           87.9%
+  Tetronarce_californica_P37379    57.1%
+
+Residuo de cada especie en las posiciones de la proteína humana:
+                                    30   46   50   51   53
+  Homo_sapiens_NM_000345.4           A    E    H    G    A
+  Mus_musculus_O55042                A    E    H    G    T
+  Rattus_norvegicus_P37377           A    E    H    G    T
+  Serinus_canaria_Q91448             A    E    H    G    T
+  Tetronarce_californica_P37379      A    E    Q    S    N
+
+Conservación por región (% de posiciones idénticas en todas las especies):
+    1-60  N-terminal (se une a membranas)     76.7%
+   61-95  NAC (forma los agregados)           62.9%
+   96-140 C-terminal (ácida, flexible)        20.0%
+  Total: 77/140 posiciones idénticas (55.0%)
+
+Bloques 100% conservados de 6 o más residuos:
+   11-26  AKEGVVAAAEKTKQGV
+   32-37  KTKEGV
+   44-49  TKEGVV
+   57-62  EKTKEQ
+   66-71  VGGAVV

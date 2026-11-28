@@ -1,0 +1,117 @@
+BLASTP local contra Swiss-Prot
+Consulta: NM_000345.4_ORF_frame+1 (140 aa)
+Hits encontrados: 32
+
+  #  Accession  %Ident   E-value    Bits  Cob%  Proteína [especie]
+  1  P37840      100.0  6.39e-94   270.4 100.0  Alpha-synuclein [Homo sapiens]
+  2  P61139       99.3  1.35e-93   269.6 100.0  Alpha-synuclein [Erythrocebus patas]
+  3  P61142       98.6  1.87e-93   269.2 100.0  Alpha-synuclein [Macaca fascicularis]
+  4  P61146       99.3  1.08e-92   267.3 100.0  Alpha-synuclein [Pongo abelii]
+  5  P61147       96.4  4.19e-91   263.1 100.0  Alpha-synuclein [Saguinus labiatus]
+  6  Q3I5G7       97.9  9.23e-91   262.3 100.0  Alpha-synuclein [Sus scrofa]
+  7  P61138       95.7  3.03e-89   258.5 100.0  Alpha-synuclein [Ateles geoffroyi]
+  8  P37377       95.0  2.09e-88   256.5 100.0  Alpha-synuclein [Rattus norvegicus]
+  9  O55042       95.0  5.42e-88   255.4 100.0  Alpha-synuclein [Mus musculus]
+ 10  Q3T0G8       94.3  3.07e-87   253.4 100.0  Alpha-synuclein [Bos taurus]
+ 11  Q91448       86.7  3.54e-77   228.0 100.0  Alpha-synuclein [Serinus canaria]
+ 12  Q63754       59.5  5.14e-38   128.6  90.0  Beta-synuclein [Rattus norvegicus]
+ 13  P33567       73.0  7.77e-38   128.3  71.4  Beta-synuclein [Bos taurus]
+ 14  Q16143       58.0  7.77e-38   128.3  90.0  Beta-synuclein [Homo sapiens]
+ 15  Q91ZZ3       58.0  4.13e-35   121.3  90.0  Beta-synuclein [Mus musculus]
+ 16  Q2PFW6       63.6  1.67e-34   119.4  78.6  Gamma-synuclein [Macaca fascicularis]
+ 17  Q9Z0F7       66.0  2.55e-33   116.3  71.4  Gamma-synuclein [Mus musculus]
+ 18  O76070       62.7  3.07e-33   116.3  78.6  Gamma-synuclein [Homo sapiens]
+ 19  Q9NZ50       66.0  3.27e-32   113.6  71.4  Gamma-synuclein [Bos taurus]
+ 20  Q63544       62.0  6.91e-28   102.4  71.4  Gamma-synuclein [Rattus norvegicus]
+ 21  P37379       55.9  2.66e-27   101.7  94.3  Synuclein [Tetronarce californica]
+ 22  Q9M9W7       33.3  3.64e-01    33.9  50.0  Putative pectinesterase/pectinesterase inhibitor 22 [Arabidopsis thaliana]
+ 23  O81906       34.1  1.90e+00    31.6  55.0  G-type lectin S-receptor-like serine/threonine-protein kinase B120 [Arabidopsis thaliana]
+ 24  Q5L3D2       39.5  4.41e+00    30.8  30.7  Phosphoribosylformylglycinamidine synthase subunit PurL [Geobacillus kaustophilus HTA426]
+ 25  A4IJX3       39.5  4.46e+00    30.4  30.7  Phosphoribosylformylglycinamidine synthase subunit PurL [Geobacillus thermodenitrificans NG80-2]
+ 26  Q8PXH2       29.5  4.74e+00    30.4  75.0  DNA polymerase II large subunit [Methanosarcina mazei Go1]
+ 27  Q573D5       24.4  4.74e+00    30.4  64.3  Uncharacterized protein ORF554 [Acidianus filamentous virus 2 (isolate Pozzuoli)]
+ 28  Q5THJ4       26.0  5.23e+00    30.4  72.1  Intermembrane lipid transfer protein VPS13D [Homo sapiens]
+ 29  Q5FFS3       29.1  6.05e+00    30.0  61.4  Phenylalanine--tRNA ligase beta subunit [Ehrlichia ruminantium str. Gardel]
+ 30  B7GFT8       26.7  6.79e+00    30.0  61.4  Phosphoribosylformylglycinamidine synthase subunit PurL [Anoxybacillus flavithermus WK1]
+ 31  C5D4I0       37.2  7.26e+00    30.0  30.7  Phosphoribosylformylglycinamidine synthase subunit PurL [Geobacillus sp. WCH70]
+ 32  Q8BU04       35.1  7.63e+00    29.6  40.0  Putative E3 ubiquitin-protein ligase UBR7 [Mus musculus]
+
+----------------------------------------------------------------------
+P37840 Alpha-synuclein [Homo sapiens]
+Score = 270.4 bits, E-value = 6.39e-94, Identidades = 140/140, Positivos = 140/140, Gaps = 0
+
+Query  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+             MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+Sbjct  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+
+Query  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+             EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+Sbjct  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+
+Query  121   DNEAYEMPSEEGYQDYEPEA
+             DNEAYEMPSEEGYQDYEPEA
+Sbjct  121   DNEAYEMPSEEGYQDYEPEA
+
+----------------------------------------------------------------------
+P61139 Alpha-synuclein [Erythrocebus patas]
+Score = 269.6 bits, E-value = 1.35e-93, Identidades = 139/140, Positivos = 140/140, Gaps = 0
+
+Query  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+             MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+Sbjct  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+
+Query  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+             EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGIL+DMPVDP
+Sbjct  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILQDMPVDP
+
+Query  121   DNEAYEMPSEEGYQDYEPEA
+             DNEAYEMPSEEGYQDYEPEA
+Sbjct  121   DNEAYEMPSEEGYQDYEPEA
+
+----------------------------------------------------------------------
+P61142 Alpha-synuclein [Macaca fascicularis]
+Score = 269.2 bits, E-value = 1.87e-93, Identidades = 138/140, Positivos = 140/140, Gaps = 0
+
+Query  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+             MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+Sbjct  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+
+Query  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+             EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGF+KKDQLGKNEEGAPQEGIL+DMPVDP
+Sbjct  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFIKKDQLGKNEEGAPQEGILQDMPVDP
+
+Query  121   DNEAYEMPSEEGYQDYEPEA
+             DNEAYEMPSEEGYQDYEPEA
+Sbjct  121   DNEAYEMPSEEGYQDYEPEA
+
+----------------------------------------------------------------------
+P61146 Alpha-synuclein [Pongo abelii]
+Score = 267.3 bits, E-value = 1.08e-92, Identidades = 139/140, Positivos = 139/140, Gaps = 0
+
+Query  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+             MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+Sbjct  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+
+Query  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+             EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGA QEGILEDMPVDP
+Sbjct  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGATQEGILEDMPVDP
+
+Query  121   DNEAYEMPSEEGYQDYEPEA
+             DNEAYEMPSEEGYQDYEPEA
+Sbjct  121   DNEAYEMPSEEGYQDYEPEA
+
+----------------------------------------------------------------------
+P61147 Alpha-synuclein [Saguinus labiatus]
+Score = 263.1 bits, E-value = 4.19e-91, Identidades = 135/140, Positivos = 138/140, Gaps = 0
+
+Query  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTK
+             MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGV TVAEKTK
+Sbjct  1     MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTK
+
+Query  61    EQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDP
+             EQVTNVGGAVVTGVTAVAQKTVEGAG+IAAATGFV+KD LGK+EEGAPQEGILEDMPVDP
+Sbjct  61    EQVTNVGGAVVTGVTAVAQKTVEGAGNIAAATGFVRKDHLGKSEEGAPQEGILEDMPVDP
+
+Query  121   DNEAYEMPSEEGYQDYEPEA
+             DNEAYEMPSEEGYQDYEPEA
+Sbjct  121   DNEAYEMPSEEGYQDYEPEA

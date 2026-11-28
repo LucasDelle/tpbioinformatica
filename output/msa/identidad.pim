@@ -1,0 +1,11 @@
+#
+#
+#  Percent Identity  Matrix - created by Clustal2.1 
+#
+#
+
+     1: Homo_sapiens_NM_000345.4       100.00   95.00   95.00   87.86   61.07
+     2: Mus_musculus_O55042             95.00  100.00   99.29   87.14   61.83
+     3: Rattus_norvegicus_P37377        95.00   99.29  100.00   87.14   61.83
+     4: Serinus_canaria_Q91448          87.86   87.14   87.14  100.00   59.09
+     5: Tetronarce_californica_P37379   61.07   61.83   61.83   59.09  100.00

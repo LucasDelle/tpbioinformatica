@@ -1,0 +1,10 @@
+(
+Homo_sapiens_NM_000345.4:0.02512,
+(
+Mus_musculus_O55042:0.00357,
+Rattus_norvegicus_P37377:0.00357)
+:0.02131,
+(
+Serinus_canaria_Q91448:0.07553,
+Tetronarce_californica_P37379:0.33356)
+:0.02570);

@@ -1,0 +1,32 @@
+BLASTP local contra Swiss-Prot
+Consulta: NM_000345.4_frame-2 (1058 aa)
+Hits encontrados: 3
+
+  #  Accession  %Ident   E-value    Bits  Cob%  Proteína [especie]
+  1  O00370       43.8  6.04e-06    54.3   4.5  LINE-1 retrotransposable element ORF2 protein [Homo sapiens]
+  2  P08548       43.8  5.22e-05    51.2   4.5  LINE-1 reverse transcriptase homolog [Nycticebus coucang]
+  3  P11369       41.7  7.65e-02    40.8   4.5  LINE-1 retrotransposable element ORF2 protein [Mus musculus]
+
+----------------------------------------------------------------------
+O00370 LINE-1 retrotransposable element ORF2 protein [Homo sapiens]
+Score = 54.3 bits, E-value = 6.04e-06, Identidades = 21/48, Positivos = 36/48, Gaps = 0
+
+Query  530   ITIINTYTSNNSSPKYVKQTLTGLKGEIDHSTIVVGVFNTPLSIINHS
+             +TI+N Y  N  +P+++KQ L+ L+ ++D  T+++G FNTPLSI++ S
+Sbjct  109   LTILNIYAPNTGAPRFIKQVLSDLQRDLDSHTLIMGDFNTPLSILDRS
+
+----------------------------------------------------------------------
+P08548 LINE-1 reverse transcriptase homolog [Nycticebus coucang]
+Score = 51.2 bits, E-value = 5.22e-05, Identidades = 21/48, Positivos = 37/48, Gaps = 0
+
+Query  530   ITIINTYTSNNSSPKYVKQTLTGLKGEIDHSTIVVGVFNTPLSIINHS
+             I+IIN Y  N+++P+++++TLT +   I  ++IVVG FNTPL++++ S
+Sbjct  108   ISIINIYAPNHNAPQFIRETLTDMSNLISSTSIVVGDFNTPLAVLDRS
+
+----------------------------------------------------------------------
+P11369 LINE-1 retrotransposable element ORF2 protein [Mus musculus]
+Score = 40.8 bits, E-value = 7.65e-02, Identidades = 20/48, Positivos = 29/48, Gaps = 0
+
+Query  530   ITIINTYTSNNSSPKYVKQTLTGLKGEIDHSTIVVGVFNTPLSIINHS
+             ++I+N Y  N  +  +++ TL  LK  I   TI+VG FNTPLS  + S
+Sbjct  116   LSILNIYAPNARAATFIRDTLVKLKAYIAPHTIIVGDFNTPLSSKDRS

@@ -1,0 +1,5 @@
+BLASTP local contra Swiss-Prot
+Consulta: NM_000345.4_frame-3 (1058 aa)
+Hits encontrados: 0
+
+  #  Accession  %Ident   E-value    Bits  Cob%  Proteína [especie]

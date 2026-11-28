@@ -1,0 +1,938 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>db/swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_1</BlastOutput_query-ID>
+  <BlastOutput_query-def>NM_000345.4_ORF_frame+1</BlastOutput_query-def>
+  <BlastOutput_query-len>140</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_1</Iteration_query-ID>
+  <Iteration_query-def>NM_000345.4_ORF_frame+1</Iteration_query-def>
+  <Iteration_query-len>140</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|P37840.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein; AltName: Full=Non-A beta component of AD amyloid; AltName: Full=Non-A4 component of amyloid precursor; Short=NACP [Homo sapiens] &gt;sp|P61140.1| RecName: Full=Alpha-synuclein [Gorilla gorilla gorilla] &gt;sp|P61144.1| RecName: Full=Alpha-synuclein [Pan paniscus] &gt;sp|P61145.1| RecName: Full=Alpha-synuclein [Pan troglodytes]</Hit_def>
+  <Hit_accession>P37840</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>270.396</Hsp_bit-score>
+      <Hsp_score>690</Hsp_score>
+      <Hsp_evalue>6.39005e-94</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>140</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|P61139.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Erythrocebus patas]</Hit_def>
+  <Hit_accession>P61139</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>269.626</Hsp_bit-score>
+      <Hsp_score>688</Hsp_score>
+      <Hsp_evalue>1.34774e-93</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>139</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILQDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGIL+DMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P61142.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Macaca fascicularis] &gt;sp|P61143.1| RecName: Full=Alpha-synuclein [Macaca mulatta]</Hit_def>
+  <Hit_accession>P61142</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>269.24</Hsp_bit-score>
+      <Hsp_score>687</Hsp_score>
+      <Hsp_evalue>1.87323e-93</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>138</Hsp_identity>
+      <Hsp_positive>140</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFIKKDQLGKNEEGAPQEGILQDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGF+KKDQLGKNEEGAPQEGIL+DMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|P61146.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Pongo abelii]</Hit_def>
+  <Hit_accession>P61146</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>267.314</Hsp_bit-score>
+      <Hsp_score>682</Hsp_score>
+      <Hsp_evalue>1.08435e-92</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>139</Hsp_identity>
+      <Hsp_positive>139</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGATQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGA QEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|P61147.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Saguinus labiatus]</Hit_def>
+  <Hit_accession>P61147</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>263.077</Hsp_bit-score>
+      <Hsp_score>671</Hsp_score>
+      <Hsp_evalue>4.19009e-91</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>135</Hsp_identity>
+      <Hsp_positive>138</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGNIAAATGFVRKDHLGKSEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGV TVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAG+IAAATGFV+KD LGK+EEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|Q3I5G7.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Sus scrofa]</Hit_def>
+  <Hit_accession>Q3I5G7</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>262.307</Hsp_bit-score>
+      <Hsp_score>669</Hsp_score>
+      <Hsp_evalue>9.23337e-91</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>137</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTNVGEAVVTGVTAVAQKTVEGAGSIAAATGFGKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGV TVAEKTKEQVTNVG AVVTGVTAVAQKTVEGAGSIAAATGF KKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|P61138.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Ateles geoffroyi] &gt;sp|P61141.1| RecName: Full=Alpha-synuclein [Lagothrix lagotricha]</Hit_def>
+  <Hit_accession>P61138</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>258.455</Hsp_bit-score>
+      <Hsp_score>659</Hsp_score>
+      <Hsp_evalue>3.02575e-89</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>134</Hsp_identity>
+      <Hsp_positive>137</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTSVGGAVVTGVTAVAQKTVEGAGNIAAATGFVKKDHSGKSEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGV TVAEKTKEQVT+VGGAVVTGVTAVAQKTVEGAG+IAAATGFVKKD  GK+EEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|P37377.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Rattus norvegicus]</Hit_def>
+  <Hit_accession>P37377</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>256.529</Hsp_bit-score>
+      <Hsp_score>654</Hsp_score>
+      <Hsp_evalue>2.08714e-88</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>133</Hsp_identity>
+      <Hsp_positive>136</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGNIAAATGFVKKDQMGKGEEGYPQEGILEDMPVDPSSEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGV TVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAG+IAAATGFVKKDQ+GK EEG PQEGILEDMPVDP +EAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|O55042.2|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein; AltName: Full=Non-A beta component of AD amyloid; AltName: Full=Non-A4 component of amyloid precursor; Short=NACP [Mus musculus]</Hit_def>
+  <Hit_accession>O55042</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>255.373</Hsp_bit-score>
+      <Hsp_score>651</Hsp_score>
+      <Hsp_evalue>5.4217e-88</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>133</Hsp_identity>
+      <Hsp_positive>136</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGNIAAATGFVKKDQMGKGEEGYPQEGILEDMPVDPGSEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGV TVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAG+IAAATGFVKKDQ+GK EEG PQEGILEDMPVDP +EAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|Q3T0G8.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein [Bos taurus]</Hit_def>
+  <Hit_accession>Q3T0G8</Hit_accession>
+  <Hit_len>140</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>253.447</Hsp_bit-score>
+      <Hsp_score>646</Hsp_score>
+      <Hsp_evalue>3.06933e-87</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>140</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>132</Hsp_identity>
+      <Hsp_positive>134</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>140</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGRTKEGVLYVGSKTKEGVVHGVTTVAEKTKEQVTNVGEAVVTGVTAVAQKTVEGAGSIAAATGFGKKDHMGKGEEGASQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAG+TKEGVLYVGSKTKEGVVHGV TVAEKTKEQVTNVG AVVTGVTAVAQKTVEGAGSIAAATGF KKD +GK EEGA QEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|Q91448.1|</Hit_id>
+  <Hit_def>RecName: Full=Alpha-synuclein; AltName: Full=Synelfin [Serinus canaria]</Hit_def>
+  <Hit_accession>Q91448</Hit_accession>
+  <Hit_len>143</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>228.024</Hsp_bit-score>
+      <Hsp_score>580</Hsp_score>
+      <Hsp_evalue>3.54339e-77</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>140</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>143</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>124</Hsp_identity>
+      <Hsp_positive>130</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>143</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGK-NEEGAPQEGILEDM--PVDPDNEAYEMPSEEGYQDYEPEA</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSRTKEGVVHGVTTVAEKTKEQVSNVGGAVVTGVTAVAQKTVEGAGNIAAATGLVKKDQLAKQNEEGFLQEGMVNNTGAAVDPDNEAYEMPPEEEYQDYEPEA</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGS+TKEGVVHGV TVAEKTKEQV+NVGGAVVTGVTAVAQKTVEGAG+IAAATG VKKDQL K NEEG  QEG++ +    VDPDNEAYEMP EE YQDYEPEA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|Q63754.1|</Hit_id>
+  <Hit_def>RecName: Full=Beta-synuclein; AltName: Full=Phosphoneuroprotein 14; Short=PNP 14 [Rattus norvegicus]</Hit_def>
+  <Hit_accession>Q63754</Hit_accession>
+  <Hit_len>137</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.642</Hsp_bit-score>
+      <Hsp_score>322</Hsp_score>
+      <Hsp_evalue>5.14025e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>120</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>78</Hsp_identity>
+      <Hsp_positive>93</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPV-----DPDNEAYE</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSMAKEGVVAAAEKTKQGVTEAAEKTKEGVLYVGSKTKEGVVQGVASVAEKTKEQASHLGGAVFS-----------GAGNIAAATGLVKKEEFPTDLKPEEVAQEAAEEPLIEPLMEPEGESYE</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLS AKEGVVAAAEKTKQGV EAA KTKEGVLYVGSKTKEGVV GVA+VAEKTKEQ +++GGAV +           GAG+IAAATG VKK++   + +         + P+     +P+ E+YE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|P33567.1|</Hit_id>
+  <Hit_def>RecName: Full=Beta-synuclein; AltName: Full=14 kDa brain-specific protein; AltName: Full=Phosphoneuroprotein 14; Short=PNP 14 [Bos taurus]</Hit_def>
+  <Hit_accession>P33567</Hit_accession>
+  <Hit_len>134</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.257</Hsp_bit-score>
+      <Hsp_score>321</Hsp_score>
+      <Hsp_evalue>7.76632e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>100</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>73</Hsp_identity>
+      <Hsp_positive>81</Hsp_positive>
+      <Hsp_gaps>11</Hsp_gaps>
+      <Hsp_align-len>100</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQL</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSMAKEGVVAAAEKTKQGVTEAAEKTKEGVLYVGSKTKEGVVQGVASVAEKTKEQASHLGGAVFS-----------GAGNIAAATGLVKKEEF</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLS AKEGVVAAAEKTKQGV EAA KTKEGVLYVGSKTKEGVV GVA+VAEKTKEQ +++GGAV +           GAG+IAAATG VKK++ </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|Q16143.1|</Hit_id>
+  <Hit_def>RecName: Full=Beta-synuclein [Homo sapiens]</Hit_def>
+  <Hit_accession>Q16143</Hit_accession>
+  <Hit_len>134</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>128.257</Hsp_bit-score>
+      <Hsp_score>321</Hsp_score>
+      <Hsp_evalue>7.76632e-38</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>120</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>76</Hsp_identity>
+      <Hsp_positive>93</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPV-----DPDNEAYE</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSMAKEGVVAAAEKTKQGVTEAAEKTKEGVLYVGSKTREGVVQGVASVAEKTKEQASHLGGAVFS-----------GAGNIAAATGLVKREEFPTDLKPEEVAQEAAEEPLIEPLMEPEGESYE</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLS AKEGVVAAAEKTKQGV EAA KTKEGVLYVGSKT+EGVV GVA+VAEKTKEQ +++GGAV +           GAG+IAAATG VK+++   + +         + P+     +P+ E+YE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|Q91ZZ3.1|</Hit_id>
+  <Hit_def>RecName: Full=Beta-synuclein [Mus musculus]</Hit_def>
+  <Hit_accession>Q91ZZ3</Hit_accession>
+  <Hit_len>133</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>121.324</Hsp_bit-score>
+      <Hsp_score>303</Hsp_score>
+      <Hsp_evalue>4.1333e-35</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>126</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>119</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>76</Hsp_identity>
+      <Hsp_positive>91</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>131</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPV-----DPDNEAYE</Hsp_qseq>
+      <Hsp_hseq>MDVFMKGLSMAKEGVVAAAEKTKQGVTEAAEKTKEGVLYVGSKTS-GVVQGVASVAEKTKEQASHLGGAVFS-----------GAGNIAAATGLVKKEEFPTDLKPEEVAQEAAEEPLIEPLMEPEGESYE</Hsp_hseq>
+      <Hsp_midline>MDVFMKGLS AKEGVVAAAEKTKQGV EAA KTKEGVLYVGSKT  GVV GVA+VAEKTKEQ +++GGAV +           GAG+IAAATG VKK++   + +         + P+     +P+ E+YE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|Q2PFW6.1|</Hit_id>
+  <Hit_def>RecName: Full=Gamma-synuclein [Macaca fascicularis]</Hit_def>
+  <Hit_accession>Q2PFW6</Hit_accession>
+  <Hit_len>127</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>119.398</Hsp_bit-score>
+      <Hsp_score>298</Hsp_score>
+      <Hsp_evalue>1.66675e-34</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>110</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>107</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>70</Hsp_identity>
+      <Hsp_positive>80</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQE</Hsp_qseq>
+      <Hsp_hseq>MDVFKKGFSIAKEGVVGAVEKTKQGVTEAAEKTKEGVMYVGTKTKENVVHSVTSVAEKTKEQANAVSEAVVSSVNTVAAKTVEEAENIAVTSGVVRKEDL---KPSAPQQ</Hsp_hseq>
+      <Hsp_midline>MDVF KG S AKEGVV A EKTKQGV EAA KTKEGV+YVG+KTKE VVH V +VAEKTKEQ   V  AVV+ V  VA KTVE A +IA  +G V+K+ L   +  APQ+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|Q9Z0F7.1|</Hit_id>
+  <Hit_def>RecName: Full=Gamma-synuclein; AltName: Full=Persyn [Mus musculus]</Hit_def>
+  <Hit_accession>Q9Z0F7</Hit_accession>
+  <Hit_len>123</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>116.316</Hsp_bit-score>
+      <Hsp_score>290</Hsp_score>
+      <Hsp_evalue>2.55486e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>100</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>100</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>66</Hsp_identity>
+      <Hsp_positive>73</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>100</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQL</Hsp_qseq>
+      <Hsp_hseq>MDVFKKGFSIAKEGVVGAVEKTKQGVTEAAEKTKEGVMYVGTKTKENVVQSVTSVAEKTKEQANAVSEAVVSSVNTVANKTVEEAENIVVTTGVVRKEDL</Hsp_hseq>
+      <Hsp_midline>MDVF KG S AKEGVV A EKTKQGV EAA KTKEGV+YVG+KTKE VV  V +VAEKTKEQ   V  AVV+ V  VA KTVE A +I   TG V+K+ L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|O76070.2|</Hit_id>
+  <Hit_def>RecName: Full=Gamma-synuclein; AltName: Full=Breast cancer-specific gene 1 protein; AltName: Full=Persyn; AltName: Full=Synoretin; Short=SR [Homo sapiens]</Hit_def>
+  <Hit_accession>O76070</Hit_accession>
+  <Hit_len>127</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>116.316</Hsp_bit-score>
+      <Hsp_score>290</Hsp_score>
+      <Hsp_evalue>3.06577e-33</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>110</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>107</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>78</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>110</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQE</Hsp_qseq>
+      <Hsp_hseq>MDVFKKGFSIAKEGVVGAVEKTKQGVTEAAEKTKEGVMYVGAKTKENVVQSVTSVAEKTKEQANAVSEAVVSSVNTVATKTVEEAENIAVTSGVVRKEDL---RPSAPQQ</Hsp_hseq>
+      <Hsp_midline>MDVF KG S AKEGVV A EKTKQGV EAA KTKEGV+YVG+KTKE VV  V +VAEKTKEQ   V  AVV+ V  VA KTVE A +IA  +G V+K+ L      APQ+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|Q9NZ50.1|</Hit_id>
+  <Hit_def>RecName: Full=Gamma-synuclein; AltName: Full=Synoretin; Short=SR [Bos taurus]</Hit_def>
+  <Hit_accession>Q9NZ50</Hit_accession>
+  <Hit_len>127</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>113.62</Hsp_bit-score>
+      <Hsp_score>283</Hsp_score>
+      <Hsp_evalue>3.26544e-32</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>100</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>100</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>66</Hsp_identity>
+      <Hsp_positive>73</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>100</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQL</Hsp_qseq>
+      <Hsp_hseq>MDVFKKGFSIAKEGVVGAVEKTKQGVTEAAEKTKEGVMYVGAKTKEGVVQSVTSVAEKTKEQANAVSEAVVSSVNTVATKTVEEVENIAVTSGVVHKEAL</Hsp_hseq>
+      <Hsp_midline>MDVF KG S AKEGVV A EKTKQGV EAA KTKEGV+YVG+KTKEGVV  V +VAEKTKEQ   V  AVV+ V  VA KTVE   +IA  +G V K+ L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>sp|Q63544.2|</Hit_id>
+  <Hit_def>RecName: Full=Gamma-synuclein; AltName: Full=Persyn; AltName: Full=Sensory neuron synuclein [Rattus norvegicus]</Hit_def>
+  <Hit_accession>Q63544</Hit_accession>
+  <Hit_len>123</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>102.449</Hsp_bit-score>
+      <Hsp_score>254</Hsp_score>
+      <Hsp_evalue>6.90772e-28</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>100</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>100</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>62</Hsp_identity>
+      <Hsp_positive>70</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>100</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQL</Hsp_qseq>
+      <Hsp_hseq>MDVFKKGFSIAREGVVGAVEKTKQGVTEAAEKTKEGVMYVGTKTKGERGTSVTSVAEKTKEQANAVSEAVVSSVNTVATKTVEEAENIVVTTGVVRKEDL</Hsp_hseq>
+      <Hsp_midline>MDVF KG S A+EGVV A EKTKQGV EAA KTKEGV+YVG+KTK      V +VAEKTKEQ   V  AVV+ V  VA KTVE A +I   TG V+K+ L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>sp|P37379.2|</Hit_id>
+  <Hit_def>RecName: Full=Synuclein [Tetronarce californica]</Hit_def>
+  <Hit_accession>P37379</Hit_accession>
+  <Hit_len>143</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>101.679</Hsp_bit-score>
+      <Hsp_score>252</Hsp_score>
+      <Hsp_evalue>2.66493e-27</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>132</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>142</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>81</Hsp_identity>
+      <Hsp_positive>91</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>145</Hsp_align-len>
+      <Hsp_qseq>MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTK-----------EGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILE--DMPVDPDNEAYEMPSEEG</Hsp_qseq>
+      <Hsp_hseq>MDVLKKGFSFAKEGVVAAAEKTKQGVQDAAEKTKQGVQDAAEKTKEGVMYVGTKTKEGVVQSVNTVTEKTKEQANVVGGAVVAGVNTVASKTVEGVENVAAASGVVKLDEHGRE---IPAEQVAEGKQTTQEPLVEATEATEETG</Hsp_hseq>
+      <Hsp_midline>MDV  KG S AKEGVVAAAEKTKQGV +AA KTK           EGV+YVG+KTKEGVV  V TV EKTKEQ   VGGAVV GV  VA KTVEG  ++AAA+G VK D+ G+     P E + E      +P  EA E   E G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>sp|Q9M9W7.1|</Hit_id>
+  <Hit_def>RecName: Full=Putative pectinesterase/pectinesterase inhibitor 22; Includes: RecName: Full=Pectinesterase inhibitor 22; AltName: Full=Pectin methylesterase inhibitor 22; Includes: RecName: Full=Pectinesterase 22; Short=PE 22; AltName: Full=Pectin methylesterase 22; Short=AtPME22; Flags: Precursor [Arabidopsis thaliana]</Hit_def>
+  <Hit_accession>Q9M9W7</Hit_accession>
+  <Hit_len>543</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>33.8834</Hsp_bit-score>
+      <Hsp_score>76</Hsp_score>
+      <Hsp_evalue>0.364046</Hsp_evalue>
+      <Hsp_query-from>66</Hsp_query-from>
+      <Hsp_query-to>135</Hsp_query-to>
+      <Hsp_hit-from>298</Hsp_hit-from>
+      <Hsp_hit-to>368</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>32</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>72</Hsp_align-len>
+      <Hsp_qseq>VGGAVVTGVTAVAQ--KTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQD</Hsp_qseq>
+      <Hsp_hseq>IGQTIITGDRNFMQGLTTFRTATVAVSGRGFIAKDITFRNTAG-PQNRQAVALRVDSDQSAFYRCSVEGYQD</Hsp_hseq>
+      <Hsp_midline>+G  ++TG     Q   T   A    +  GF+ KD   +N  G PQ      + VD D  A+   S EGYQD</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>sp|O81906.1|</Hit_id>
+  <Hit_def>RecName: Full=G-type lectin S-receptor-like serine/threonine-protein kinase B120; Flags: Precursor [Arabidopsis thaliana]</Hit_def>
+  <Hit_accession>O81906</Hit_accession>
+  <Hit_len>849</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>31.5722</Hsp_bit-score>
+      <Hsp_score>70</Hsp_score>
+      <Hsp_evalue>1.9003</Hsp_evalue>
+      <Hsp_query-from>39</Hsp_query-from>
+      <Hsp_query-to>115</Hsp_query-to>
+      <Hsp_hit-from>472</Hsp_hit-from>
+      <Hsp_hit-to>550</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>40</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>82</Hsp_align-len>
+      <Hsp_qseq>YVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVE----GAGSIAAATG-FVKKDQLGKNEEGAPQEGILED</Hsp_qseq>
+      <Hsp_hseq>YCGKNTDTSVV--VADLT-KSKETTSAFSGSVDIMIEGKAVNTSELPVFSLNAIAIATNDFCKENELGRGGFGPVYKGVLED</Hsp_hseq>
+      <Hsp_midline>Y G  T   VV  VA +  K+KE  +   G+V   +   A  T E       +IA AT  F K+++LG+   G   +G+LED</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>sp|Q5L3D2.1|</Hit_id>
+  <Hit_def>RecName: Full=Phosphoribosylformylglycinamidine synthase subunit PurL; Short=FGAM synthase; AltName: Full=Formylglycinamide ribonucleotide amidotransferase subunit II; Short=FGAR amidotransferase II; Short=FGAR-AT II; AltName: Full=Glutamine amidotransferase PurL; AltName: Full=Phosphoribosylformylglycinamidine synthase subunit II [Geobacillus kaustophilus HTA426]</Hit_def>
+  <Hit_accession>Q5L3D2</Hit_accession>
+  <Hit_len>742</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.8018</Hsp_bit-score>
+      <Hsp_score>68</Hsp_score>
+      <Hsp_evalue>4.41445</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>62</Hsp_query-to>
+      <Hsp_hit-from>197</Hsp_hit-from>
+      <Hsp_hit-to>236</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>17</Hsp_identity>
+      <Hsp_positive>24</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>43</Hsp_align-len>
+      <Hsp_qseq>EKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQ</Hsp_qseq>
+      <Hsp_hseq>EDIQRGVATGVGNT---VMYVGAKTGRDGIHGATFASEELSEQ</Hsp_hseq>
+      <Hsp_midline>E  ++GVA   G T   V+YVG+KT    +HG    +E+  EQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>sp|A4IJX3.1|</Hit_id>
+  <Hit_def>RecName: Full=Phosphoribosylformylglycinamidine synthase subunit PurL; Short=FGAM synthase; AltName: Full=Formylglycinamide ribonucleotide amidotransferase subunit II; Short=FGAR amidotransferase II; Short=FGAR-AT II; AltName: Full=Glutamine amidotransferase PurL; AltName: Full=Phosphoribosylformylglycinamidine synthase subunit II [Geobacillus thermodenitrificans NG80-2]</Hit_def>
+  <Hit_accession>A4IJX3</Hit_accession>
+  <Hit_len>742</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.4166</Hsp_bit-score>
+      <Hsp_score>67</Hsp_score>
+      <Hsp_evalue>4.45606</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>62</Hsp_query-to>
+      <Hsp_hit-from>197</Hsp_hit-from>
+      <Hsp_hit-to>236</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>17</Hsp_identity>
+      <Hsp_positive>24</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>43</Hsp_align-len>
+      <Hsp_qseq>EKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQ</Hsp_qseq>
+      <Hsp_hseq>EDIQRGVATGVGNT---VMYVGAKTGRDGIHGATFASEELSEQ</Hsp_hseq>
+      <Hsp_midline>E  ++GVA   G T   V+YVG+KT    +HG    +E+  EQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>sp|Q8PXH2.1|</Hit_id>
+  <Hit_def>RecName: Full=DNA polymerase II large subunit; Short=Pol II; AltName: Full=Exodeoxyribonuclease large subunit [Methanosarcina mazei Go1]</Hit_def>
+  <Hit_accession>Q8PXH2</Hit_accession>
+  <Hit_len>1152</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.4166</Hsp_bit-score>
+      <Hsp_score>67</Hsp_score>
+      <Hsp_evalue>4.7369</Hsp_evalue>
+      <Hsp_query-from>14</Hsp_query-from>
+      <Hsp_query-to>118</Hsp_query-to>
+      <Hsp_hit-from>59</Hsp_hit-from>
+      <Hsp_hit-to>148</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>31</Hsp_identity>
+      <Hsp_positive>44</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>105</Hsp_align-len>
+      <Hsp_qseq>GVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPV</Hsp_qseq>
+      <Hsp_hseq>GVKGVAEKIRE--LEARMSREEAALEIGKQVAEGVV-GSFPSKKDAVEAAIRVSMAVLT------------EGVVAAPIEGIDKVDLGKNDDGSQYIRIFYSGPI</Hsp_hseq>
+      <Hsp_midline>GV   AEK ++   EA    +E  L +G +  EGVV G     +   E    V  AV+T             G +AA    + K  LGKN++G+    I    P+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>sp|Q573D5.1|</Hit_id>
+  <Hit_def>RecName: Full=Uncharacterized protein ORF554 [Acidianus filamentous virus 2 (isolate Pozzuoli)]</Hit_def>
+  <Hit_accession>Q573D5</Hit_accession>
+  <Hit_len>554</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.4166</Hsp_bit-score>
+      <Hsp_score>67</Hsp_score>
+      <Hsp_evalue>4.73821</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>93</Hsp_query-to>
+      <Hsp_hit-from>34</Hsp_hit-from>
+      <Hsp_hit-to>119</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>22</Hsp_identity>
+      <Hsp_positive>34</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>90</Hsp_align-len>
+      <Hsp_qseq>FMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATG</Hsp_qseq>
+      <Hsp_hseq>FITGIEKDITNFFSGASDTFSGVVNFGSNIVNGV----QNAVQGVVHSIANIAQGIYNGILSIGSDIVNIFGQIGGAIWHGLVSFATAFG</Hsp_hseq>
+      <Hsp_midline>F+ G+ K      + A  T  GV         GV        +GVVH +A +A+     + ++G  +V     +      G  S A A G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>sp|Q5THJ4.2|</Hit_id>
+  <Hit_def>RecName: Full=Intermembrane lipid transfer protein VPS13D; AltName: Full=Vacuolar protein sorting-associated protein 13D [Homo sapiens]</Hit_def>
+  <Hit_accession>Q5THJ4</Hit_accession>
+  <Hit_len>4388</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.4166</Hsp_bit-score>
+      <Hsp_score>67</Hsp_score>
+      <Hsp_evalue>5.22741</Hsp_evalue>
+      <Hsp_query-from>14</Hsp_query-from>
+      <Hsp_query-to>114</Hsp_query-to>
+      <Hsp_hit-from>4104</Hsp_hit-from>
+      <Hsp_hit-to>4202</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>45</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>104</Hsp_align-len>
+      <Hsp_qseq>GVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGA---PQEGILE</Hsp_qseq>
+      <Hsp_hseq>GVSNSAAKFAGTLSDGLGKTMDNR---HQSEREYIRYHAATSGEHLVAGIHGLAHGIIGGLTSVITSTVEGVKTEGGVSGFISG--LGKGLVGTVTKPVAGALD</Hsp_hseq>
+      <Hsp_midline>GV  +A K    +++  GKT +         +E + +  AT  E     +  +   ++ G+T+V   TVEG  +    +GF+    LGK   G    P  G L+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>sp|Q5FFS3.1|</Hit_id>
+  <Hit_def>RecName: Full=Phenylalanine--tRNA ligase beta subunit; AltName: Full=Phenylalanyl-tRNA synthetase beta subunit; Short=PheRS [Ehrlichia ruminantium str. Gardel]</Hit_def>
+  <Hit_accession>Q5FFS3</Hit_accession>
+  <Hit_len>789</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.0314</Hsp_bit-score>
+      <Hsp_score>66</Hsp_score>
+      <Hsp_evalue>6.04905</Hsp_evalue>
+      <Hsp_query-from>29</Hsp_query-from>
+      <Hsp_query-to>114</Hsp_query-to>
+      <Hsp_hit-from>57</Hsp_hit-from>
+      <Hsp_hit-to>138</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>86</Hsp_align-len>
+      <Hsp_qseq>AAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILE</Hsp_qseq>
+      <Hsp_hseq>AADKLKVCQVYDGVQTFQ-VVCGASNVKVGMKSVLAYVGSVIPKNQTVIKVAKLRGVDSYGM---LCSRDELGITENDSTDEGIIE</Hsp_hseq>
+      <Hsp_midline>AA K K   +Y G +T + VV G + V    K  +  VG  +    T +    + G  S         +D+LG  E  +  EGI+E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>sp|B7GFT8.1|</Hit_id>
+  <Hit_def>RecName: Full=Phosphoribosylformylglycinamidine synthase subunit PurL; Short=FGAM synthase; AltName: Full=Formylglycinamide ribonucleotide amidotransferase subunit II; Short=FGAR amidotransferase II; Short=FGAR-AT II; AltName: Full=Glutamine amidotransferase PurL; AltName: Full=Phosphoribosylformylglycinamidine synthase subunit II [Anoxybacillus flavithermus WK1]</Hit_def>
+  <Hit_accession>B7GFT8</Hit_accession>
+  <Hit_len>740</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.0314</Hsp_bit-score>
+      <Hsp_score>66</Hsp_score>
+      <Hsp_evalue>6.79324</Hsp_evalue>
+      <Hsp_query-from>16</Hsp_query-from>
+      <Hsp_query-to>101</Hsp_query-to>
+      <Hsp_hit-from>193</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>36</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>86</Hsp_align-len>
+      <Hsp_qseq>VAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLG</Hsp_qseq>
+      <Hsp_hseq>VIRHEDIQKGIASGVGNT---VMYVGAKTGRDGIHGATFASEELTEQSEQKRPAVQVGDPFMEKLLLEACLEVIHCDALVGMQDMG</Hsp_hseq>
+      <Hsp_midline>V   E  ++G+A   G T   V+YVG+KT    +HG    +E+  EQ      AV  G   + +  +E    +      V    +G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>sp|C5D4I0.1|</Hit_id>
+  <Hit_def>RecName: Full=Phosphoribosylformylglycinamidine synthase subunit PurL; Short=FGAM synthase; AltName: Full=Formylglycinamide ribonucleotide amidotransferase subunit II; Short=FGAR amidotransferase II; Short=FGAR-AT II; AltName: Full=Glutamine amidotransferase PurL; AltName: Full=Phosphoribosylformylglycinamidine synthase subunit II [Geobacillus sp. WCH70]</Hit_def>
+  <Hit_accession>C5D4I0</Hit_accession>
+  <Hit_len>742</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>30.0314</Hsp_bit-score>
+      <Hsp_score>66</Hsp_score>
+      <Hsp_evalue>7.25548</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>62</Hsp_query-to>
+      <Hsp_hit-from>197</Hsp_hit-from>
+      <Hsp_hit-to>236</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>16</Hsp_identity>
+      <Hsp_positive>24</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>43</Hsp_align-len>
+      <Hsp_qseq>EKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQ</Hsp_qseq>
+      <Hsp_hseq>EDIQRGIASGVGNT---VMYVGAKTGRDGIHGATFASEELTEQ</Hsp_hseq>
+      <Hsp_midline>E  ++G+A   G T   V+YVG+KT    +HG    +E+  EQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>sp|Q8BU04.1|</Hit_id>
+  <Hit_def>RecName: Full=Putative E3 ubiquitin-protein ligase UBR7; AltName: Full=N-recognin-7; AltName: Full=RING-type E3 ubiquitin transferase UBR7 [Mus musculus]</Hit_def>
+  <Hit_accession>Q8BU04</Hit_accession>
+  <Hit_len>425</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>29.6462</Hsp_bit-score>
+      <Hsp_score>65</Hsp_score>
+      <Hsp_evalue>7.62964</Hsp_evalue>
+      <Hsp_query-from>76</Hsp_query-from>
+      <Hsp_query-to>131</Hsp_query-to>
+      <Hsp_hit-from>200</Hsp_hit-from>
+      <Hsp_hit-to>255</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>20</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>57</Hsp_align-len>
+      <Hsp_qseq>AVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQE-GILEDMPVDPDNEAYEMPSEE</Hsp_qseq>
+      <Hsp_hseq>AVTRISAEDDGLLPNATGMGDED-VSKPENGAPQDNGLKEDAPEHGRDSVNEVKAEQ</Hsp_hseq>
+      <Hsp_midline>AV + + E  G +  ATG   +D + K E GAPQ+ G+ ED P    +   E+ +E+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>482697</Statistics_db-num>
+      <Statistics_db-len>183502227</Statistics_db-len>
+      <Statistics_hsp-len>105</Statistics_hsp-len>
+      <Statistics_eff-space>4648666470</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
+

@@ -1,0 +1,14 @@
+BLASTP local contra Swiss-Prot
+Consulta: NM_000345.4_frame-1 (1059 aa)
+Hits encontrados: 1
+
+  #  Accession  %Ident   E-value    Bits  Cob%  Proteína [especie]
+  1  H2BKS9       42.9  1.32e+00    33.1   2.6  Mu-conotoxin TsIIIA [Conus tessulatus]
+
+----------------------------------------------------------------------
+H2BKS9 Mu-conotoxin TsIIIA [Conus tessulatus]
+Score = 33.1 bits, E-value = 1.32e+00, Identidades = 12/28, Positivos = 15/28, Gaps = 0
+
+Query  885   QLVLFDKASGCCNAPCSLHCLLGYCCHT
+             Q  LFD+  GCC  PC   C +  CC +
+Sbjct  40    QHPLFDQKRGCCRWPCPSRCGMARCCSS
