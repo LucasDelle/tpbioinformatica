@@ -1,0 +1,48 @@
+PEPSTATS of NM_000345.4_ORF_frame+1 from 1 to 140
+
+Molecular weight = 14460.16  		Residues = 140   
+Average Residue Weight  = 103.287 	Charge   = -8.5  
+Isoelectric Point = 4.3654
+A280 Molar Extinction Coefficients  = 5960 (reduced)   5960 (cystine bridges)
+A280 Extinction Coefficients 1mg/ml = 0.412 (reduced)   0.412 (cystine bridges)
+Probability of expression in inclusion bodies = 0.766
+
+Residue		Number		Mole%		DayhoffStat
+A = Ala		19		13.571 		1.578  	
+B = Asx		0		0.000  		0.000  	
+C = Cys		0		0.000  		0.000  	
+D = Asp		6		4.286  		0.779  	
+E = Glu		18		12.857 		2.143  	
+F = Phe		2		1.429  		0.397  	
+G = Gly		18		12.857 		1.531  	
+H = His		1		0.714  		0.357  	
+I = Ile		2		1.429  		0.317  	
+J = ---		0		0.000  		0.000  	
+K = Lys		15		10.714 		1.623  	
+L = Leu		4		2.857  		0.386  	
+M = Met		4		2.857  		1.681  	
+N = Asn		3		2.143  		0.498  	
+O = ---		0		0.000  		0.000  	
+P = Pro		5		3.571  		0.687  	
+Q = Gln		6		4.286  		1.099  	
+R = Arg		0		0.000  		0.000  	
+S = Ser		4		2.857  		0.408  	
+T = Thr		10		7.143  		1.171  	
+U = ---		0		0.000  		0.000  	
+V = Val		19		13.571 		2.056  	
+W = Trp		0		0.000  		0.000  	
+X = Xaa		0		0.000  		0.000  	
+Y = Tyr		4		2.857  		0.840  	
+Z = Glx		0		0.000  		0.000  	
+
+Property	Residues		Number		Mole%
+Tiny		(A+C+G+S+T)		51		36.429
+Small		(A+B+C+D+G+N+P+S+T+V)	84		60.000
+Aliphatic	(A+I+L+V)		44		31.429
+Aromatic	(F+H+W+Y)		7		 5.000
+Non-polar	(A+C+F+G+I+L+M+P+V+W+Y)	77		55.000
+Polar		(D+E+H+K+N+Q+R+S+T+Z)	63		45.000
+Charged		(B+D+E+H+K+R+Z)		40		28.571
+Basic		(H+K+R)			16		11.429
+Acidic		(B+D+E+Z)		24		17.143
+

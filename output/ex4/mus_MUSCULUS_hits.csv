@@ -1,0 +1,5 @@
+rank,accession,especie,proteina,identidad_pct,evalue,bit_score
+9,O55042,Mus musculus,Alpha-synuclein,95.0,5.42e-88,255.4
+15,Q91ZZ3,Mus musculus,Beta-synuclein,58.0,4.13e-35,121.3
+17,Q9Z0F7,Mus musculus,Gamma-synuclein,66.0,2.55e-33,116.3
+32,Q8BU04,Mus musculus,Putative E3 ubiquitin-protein ligase UBR7,35.1,7.63e+00,29.6

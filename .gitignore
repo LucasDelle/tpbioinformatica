@@ -5,3 +5,6 @@ db/
 .venv/
 __pycache__/
 *.pyc
+
+# Base PROSITE (pesada): ex5.py la descarga si falta
+data/prosite/
