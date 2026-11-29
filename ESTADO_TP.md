@@ -1,18 +1,21 @@
-# Estado del TP de Bioinformática, Parte 1 (al 28/11/2026)
+# Estado del TP de Bioinformática, Partes 1 y 2 (al 29/11/2026)
 
 Documento de traspaso: para que el asistente (o la persona) que retome el trabajo
 entienda rápido qué está hecho, qué falta y qué decisiones quedan abiertas.
-La consigna completa está en `docs/TP Bioinformatica-2026 - Parte 1.pdf`.
+Las consignas están en `docs/TP Bioinformatica-2026 - Parte 1.pdf` y
+`docs/TP Bioinformatica-2026 - Parte 2 (1).pdf`.
+
+**La entrega del TP completo (Partes 1 y 2 en PDF) es el domingo 29/11/2026.**
 
 ## Datos fijos del trabajo (no cambiar)
 
 - Enfermedad: Parkinson tipo 1 (OMIM 168601). Gen: **SNCA** (OMIM 163890).
 - mRNA de referencia: **NM_000345.4** (3177 nt). Proteína: α-sinucleína, 140 aa (UniProt P37840).
-- Entorno: Windows + PowerShell, Python 3.12 + Biopython 1.88 en `.venv`, BLAST+ 2.17.0
-  (`C:\Program Files\NCBI\blast-2.17.0+\bin`, ya en el PATH de la máquina de Lucas).
+- Entorno: Windows + PowerShell, Python 3.12 + Biopython 1.88.
+  - BLAST+ 2.17.0 en la máquina de Lucas (`C:\Program Files\NCBI\blast-2.17.0+\bin`, en el PATH).
+  - EMBOSS 6.6.0 mediante Docker en la máquina de Juan Cruz (que no tiene BLAST+ instalado).
 - Convenciones: código y comentarios en español, simples. Todo se ejecuta **desde la raíz**
-  del repo, con argumentos opcionales y valores por defecto. Cada script tiene un docstring
-  al principio con uso, argumentos y salidas.
+  del repo. Cada script tiene un docstring al principio con uso, argumentos y salidas.
 - Regla del grupo: **no hacer commit ni push sin preguntar**.
 
 ## Estado por ejercicio
@@ -22,22 +25,32 @@ La consigna completa está en `docs/TP Bioinformatica-2026 - Parte 1.pdf`.
 | 1: 6 marcos + ORF | ✅ Hecho | `scripts/ex1.py` | `output/ex1_6frames.fas`, `output/ex1_orf.fas` |
 | 2.a: BLAST local | ✅ Hecho | `scripts/ex2.py` | `output/blast/local_*.xml/.txt`, `resumen.csv` |
 | 2.a: BLAST remoto | ⚠️ Código listo, **sin resultados** (NCBI no responde) | `scripts/ex2.py --modo remoto` | falta `output/blast/remoto_*` |
-| 2.b: interpretación BLAST | ❌ Falta redactar (ver datos abajo) | — | `output/notas_interpretacion.md` |
-| 3: MSA | ✅ Hecho | `scripts/ex3.py` | `output/msa/*` |
+| 2.b: interpretación BLAST | ✅ Redactada en el informe | — | informe |
+| 3: MSA | ✅ Hecho, interpretación en el informe | `scripts/ex3.py` | `output/msa/*` |
+| 4: parseo del BLAST | ✅ Hecho | `scripts/ex4.py` | `output/ex4/*` |
+| 5: EMBOSS y PROSITE | ✅ Hecho | `scripts/ex5.py` | `output/ex5/*` |
+| 6: bases de datos (a–g) | ✅ Redactado, **a revisar por el grupo** | — | informe |
+| 7: presentación | ⚠️ Armada (15 diapositivas con guion), faltan fotos y ensayo | — | en claude.ai (privada, cuenta de Juan Cruz) |
 | README.md | ❌ No existe | — | `README.md` |
-| Notas de interpretación | ❌ No existe | — | `output/notas_interpretacion.md` |
 
-Todo lo anterior (incluida la consigna en `docs/`) está commiteado y subido a `origin/main`.
-La base `db/` **no** se sube a propósito: pesa demasiado (GitHub daba error) y cada uno la
-genera con `scripts/descargar.py`.
+Los scripts y salidas de los Ej. 1 a 5 están en `origin/main`.
+
+**No se versiona:**
+- `db/` (Swiss-Prot, ~700 MB): cada uno la genera con `python scripts/descargar.py`.
+- `data/prosite/`: `ex5.py` la descarga si falta.
+- `docs/ej6_borrador.md`: borrador local de Juan Cruz, sin commitear. Su contenido, resumido,
+  está en el informe.
+
+**Informe:** no está en el repo. La versión completa más prolija es
+`TP-Bioinformatica-Informe.docx` (hecha sobre la carátula del informe de avance, con las
+Partes 1 y 2). El grupo la está revisando y ordenando.
 
 ---
 
 ### Ejercicio 1: procesamiento de secuencias ✅
 
 - `scripts/descargar.py` baja `data/NM_000345.gbk` de NCBI y arma la base Swiss-Prot en `db/`
-  (descarga `swissprot.gz` y corre `makeblastdb`). `db/` está en `.gitignore` (~700 MB), así
-  que **cada compañero tiene que correr `python scripts/descargar.py`** con BLAST+ instalado.
+  (descarga `swissprot.gz` y corre `makeblastdb`). Requiere BLAST+ instalado.
 - `scripts/ex1.py [entrada.gbk] [salida.fas]` traduce los 6 marcos y elige como marco real el
   que tiene el ORF más largo (de M hasta el stop). Además lo valida contra el CDS anotado en
   el GenBank.
@@ -66,6 +79,9 @@ python scripts/ex2.py output/ex1_orf.fas --modo remoto    # solo el ORF, remoto
   borrar lo anterior: correr solo `--modo remoto` conserva las filas locales.
 - % identidad y E-value salen del mejor HSP. La cobertura es la unión de los HSPs sobre la
   consulta (como "Query Cover" en la web del NCBI).
+- Limitaciones conocidas: el modo remoto no tiene tiempo límite ni muestra avance (parece
+  colgado), y `resumen.csv` se escribe recién al final, así que si se corta una corrida con
+  `--modo ambos` se pierden también las filas locales de esa corrida.
 
 **Resultados locales (completos):**
 
@@ -79,38 +95,29 @@ python scripts/ex2.py output/ex1_orf.fas --modo remoto    # solo el ORF, remoto
 | frame−3 | 0 | — | — |
 | ORF (140 aa) | 32 | P37840 α-sinucleína humana, 100%, cob. 100% | 6.4e-94 |
 
-Datos para interpretar (sirven para el 2.b):
-- Solo el marco +1 da hits significativos, así que **el BLAST confirma que el marco real es el +1**.
+Datos para interpretar:
+- El marco +1 es el único que encuentra la proteína: **el BLAST confirma que el marco real es el +1**.
 - Hits del ORF: rangos 1–11 son α-sinucleínas de primates, cerdo, rata, ratón, vaca y canario
-  (86–100%, E ≤ 1e-77). Rangos 12–21 son los parálogos **β- y γ-sinucleína** (58–73%,
-  E 1e-38 a 1e-28) y la sinucleína de la raya *Tetronarce californica* (56%, E=2.7e-27).
+  (87–100%, E ≤ 4e-77). Rangos 12–20 son los parálogos **β- y γ-sinucleína** (58–73%,
+  E 5e-38 a 7e-28) y el 21 la sinucleína de la raya *Tetronarce californica* (56%, E=2.7e-27).
   Del 22 en adelante hay ruido (E > 0.3, proteínas sin relación).
 - En los marcos la cobertura sale ~13% aunque el hit sea perfecto, porque cada marco traduce
   el mRNA entero (1059 aa) y la proteína ocupa solo 140. Con el ORF la cobertura es 100%.
-- El hit del marco −2 contra LINE-1 probablemente viene de un fragmento de retrotransposón
-  en el 3'UTR del mRNA (no verificado). No es la proteína.
+- El marco −2 tiene un hit con E-value bajo contra LINE-1 (retrotransposón), pero cubre solo
+  4.5% y cae en el 3' UTR (aprox. posiciones 1446–1589 del mRNA). No es la proteína. **No
+  escribir que los otros marcos no dan ningún hit.**
 
-**BLAST remoto, el problema pendiente:**
-- El 28/11/2026 se intentó dos veces. Las dos solicitudes (RID `GPK811UT016`, marco +1, y
-  `GPNXG4JD016`, ORF de 140 aa) quedaron más de 1–2 horas en `Status=WAITING` en el NCBI y
-  nunca se procesaron. Se cortaron a mano. Log: `output/blast/corrida_remoto.log`.
-- Como falló también el ORF (corto y sin stops), se descarta un problema de la consulta.
-  Parece un problema del lado del NCBI ese día.
+**BLAST remoto, sin resultados:**
+- 28/11: dos solicitudes (RID `GPK811UT016`, marco +1, y `GPNXG4JD016`, ORF de 140 aa) quedaron
+  más de 1–2 horas en `Status=WAITING`. Log: `output/blast/corrida_remoto.log`.
+- 29/11: una solicitud del ORF (RID `GSV7YCR5016`, 15:20) hecha con un script aparte, sin
+  Biopython. El NCBI estimó **17352 s (~4,8 h)** de espera. A las 16:57 seguía en `WAITING`.
+  Conclusión: el problema es la cola del NCBI, no el código.
 - Para ver el estado de un RID:
   `https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Get&FORMAT_OBJECT=SearchInfo&RID=<RID>`
-- **Decisión abierta** (Lucas todavía no eligió):
-  1. Agregar a `ex2.py` un `--servidor ncbi|ebi` y hacer el remoto por el servicio NCBI-BLAST de
-     EBI (`https://www.ebi.ac.uk/Tools/services/rest/ncbiblast`, base UniProtKB/Swiss-Prot).
-     Es la opción recomendada: la API REST de EBI funcionó bien para el Ej. 3.
-  2. Reintentar con el NCBI otro día (`python scripts/ex2.py output/ex1_orf.fas --modo remoto`).
-  3. Las dos cosas.
-
-### Ejercicio 2.b: interpretación ❌
-
-Falta redactarla en `output/notas_interpretacion.md`, en lenguaje simple: el grupo sabe poco
-de la materia y tiene que poder defenderla. Tiene que explicar qué secuencias se encontraron
-(ortólogos vs. parálogos vs. ruido, ver arriba) y qué significan **E-value, bit score,
-% identidad, % positivos y cobertura** (el Cap. 4 de Mount es la referencia que da la consigna).
+- Alternativa sin implementar: `--servidor ncbi|ebi` usando el servicio NCBI-BLAST de EBI
+  (`https://www.ebi.ac.uk/Tools/services/rest/ncbiblast`, base UniProtKB/Swiss-Prot).
+- El informe dice que no hubo resultados remotos. Si llegan, actualizarlo.
 
 ### Ejercicio 3: MSA ✅
 
@@ -156,18 +163,66 @@ entre los hits significativos).
   de cómo se cuenta: el script divide por los 140 aa humanos y Clustal por las posiciones
   alineadas sin gaps.
 
+### Ejercicio 4: parseo del reporte BLAST ✅
+
+```powershell
+python scripts/ex4.py "Mus musculus"                  # filtra y descarga las secuencias
+python scripts/ex4.py Beta-synuclein --sin-fasta      # solo la lista, sin conexión
+```
+
+- Argumentos: `patron` (obligatorio, sin distinguir mayúsculas), `--blast` (default el XML local
+  del ORF), `--salida` (default `output/ex4`), `--sin-fasta`.
+- Si BLAST agrupa en un hit varias entradas con la misma secuencia, informa el accession de la
+  que coincide (ej. `Gorilla` devuelve P61140, no el humano).
+- Baja las secuencias completas con Entrez (punto extra). Importa funciones de `ex2.py` y `ex3.py`.
+- Resultado con `Mus musculus`: 4 hits (O55042 α, Q91ZZ3 β, Q9Z0F7 γ y Q8BU04, una ligasa de
+  ubiquitina con E=7.6, que es azar).
+
+### Ejercicio 5: EMBOSS y PROSITE ✅
+
+```powershell
+python scripts/ex5.py      # con Docker Desktop abierto, o EMBOSS en el PATH
+```
+
+- Argumentos: `proteinas` (default `output/ex1_orf.fas`), `--mrna`, `--prosite` (default
+  `data/prosite`), `--salida` (default `output/ex5`), `--minimo` (default 150 nt).
+- Corre `getorf`, `pepstats`, `prosextract` y `patmatmotifs` (`-full -noprune`).
+- Si no encuentra EMBOSS usa la imagen `quay.io/biocontainers/emboss:6.6.0--h0f19ade_14`
+  (~512 MB). Probado solo con Docker.
+- Resultados: 6 ORF de 150 nt o más (el mayor, 226–645, es la proteína de 140 aa); 14.46 kDa,
+  punto isoeléctrico 4.37, carga −8.5, sin Cys ni Trp; 8 motivos: 6 `MYRISTYL` (probables
+  falsos positivos, la modificación es de la glicina N-terminal), 1 `CK2_PHOSPHO_SITE` (54–57)
+  y 1 `TYR_PHOSPHO_SITE_1` (32–39). Ningún dominio de familia.
+
+### Ejercicio 6: bases de datos ✅ (a revisar)
+
+Consultas hechas el 29/11 por las APIs públicas (no se revisaron las páginas web a mano).
+
+- a) NCBI Gene 6622, 4q22.1.
+- b) **HomoloGene ya no está disponible** (redirige a NCBI Datasets). NCBI: 537 genes ortólogos;
+  Ensembl: 178 especies. Solo vertebrados. Parálogos: SNCB y SNCG.
+- c) RefSeq: 12 transcriptos revisados y 12 predichos; Ensembl: 40. Domina la isoforma de 140 aa.
+- d) NCBI Gene 1555 proteínas, UniProt 164, 50 en común (comparación por nombre, aproximada).
+- e–f) GO desde UniProt. KEGG hsa05010, hsa05012, hsa05022; Reactome R-HSA-977225, R-HSA-9833482.
+- g) rs104893877 (A53T), patogénica, 1 alelo en 46190 (ALFA).
+- Son **opinión a confirmar por el grupo**: por qué se eligió el gen (a) y que RefSeq es más
+  preciso que Ensembl (c).
+
 ## Pendientes, en orden
 
-1. Resolver el BLAST remoto (decisión abierta, ver Ej. 2.a) y regenerar `resumen.csv`.
-2. Escribir `output/notas_interpretacion.md`: BLAST (2.b) y MSA, en lenguaje simple.
-3. Escribir `README.md`: qué hace cada script, instalación (venv, `pip install -r requirements.txt`,
-   BLAST+, `descargar.py`), cómo ejecutar cada uno, inputs y outputs.
-4. Revisar y pedir permiso antes de cada commit/push.
+1. Terminar de revisar el informe, actualizar el índice y exportarlo a PDF. En la Introducción,
+   revisar la frase que dice que los cuerpos de Lewy están en **todos** los pacientes: algunas
+   formas genéticas no los presentan.
+2. Presentación: poner las fotos, revisar el diseño, ensayar (10 minutos justos) y exportar PDF.
+3. BLAST remoto: revisar si llegó el resultado (opcional, suma puntos).
+4. Escribir `README.md`: qué hace cada script, instalación (venv, `pip install -r requirements.txt`,
+   BLAST+, `descargar.py`, Docker o EMBOSS), cómo ejecutar cada uno, inputs y outputs.
+5. Revisar y pedir permiso antes de cada commit/push.
 
 ## Cosas a tener en cuenta
 
 - En PowerShell 5.1, `Get-Content` muestra mal los acentos de los `.txt` (ej. `ProteÃ­na`).
   Los archivos están bien en UTF-8: usar `Get-Content -Encoding UTF8`.
 - El paso de EBI tarda un par de minutos en cola (`QUEUED`). Es normal.
-- `requirements.txt` solo tiene `biopython==1.88`. Los scripts nuevos usan solo la librería
-  estándar además de Biopython (`urllib` para EBI).
+- `requirements.txt` solo tiene `biopython==1.88`. Los scripts usan solo la librería estándar
+  además de Biopython (`urllib` para EBI y PROSITE).
